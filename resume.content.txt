@@ -1,0 +1,193 @@
+them into effective digital strategies that drive results.
+• Client Engagement : Developed strong client relationships, understanding their needs, and translating 
+fostering a collaborative and innovative work environment.
+• Team Building : Recruited and mentored a talented team of developers, designers, and marketers, 
+ing timely delivery, quality, and customer satisfaction.
+• Project Management    : Managed end-to-end project lifecycles for multiple high-impact clients, ensur-
+company’s growth from startup to a recognized name in the digital solutions space.
+• Leadership  : Spearheaded strategic planning, operations, and business development, leading the 
+impactful digital marketing, and seamless automation.
+brands through expert web & mobile development, unique brand identity, dynamic content creation, 
+• Overview  : Co-founded BMP Inovations, a forward-thinking digital agency focused on transforming 
+Technologies: Python   • React • React Native  • JavaScript • Next.js
+Remote
+Bmp Inovations  • Full-time
+Feb 2022  – present
+Co-Founder & COO
+Work Experience
+Python  • JavaScript • React • Django  • React Native • Tailwind css • Git • Next.js
+Skills
+Best,Anwasi Prince Ayebaemi
+Looking forward to new challenges and opportunities!
+success.
+each project with a commitment to excellence. Let's connect and explore how my skills and enthusiasm can elevate your team's 
+Whether it's crafting robust code, collaborating with cross-functional teams, or embracing the latest industry trends, I approach 
+• Passionate about solving problems, trying new things, and always open to learning.
+• Experienced in mentoring and coaching, with skills in project management and digital marketing.
+• Co-founder and COO of BMP Inovations, where I contribute to the startup’s vision and strategy.
+• Enthusiastic about exploring new technologies, especially in the web3 space, and contributing to cutting-edge solutions.
+• Strong technical foundation with a focus on continuous learning.
+• Proven expertise in leading teams to deliver projects on time and within budget.
+Key Highlights:
+State Of Origin: Bayelsa State
+complemented by a passion for driving innovation and creating solutions that make a meaningful impact.
+I thrive on addressing complex challenges and staying at the forefront of technological advancements. My technical proficiency is 
+Currently pursuing my Higher National Diploma (HND) or National Diploma (ND) in Computer Software Engineering at NIIT Institute, 
+productivity.
+years of hands-on experience, I've led teams through the successful delivery of 10+ projects, contributing to a 40% boost in overall 
+Hello! I'm Anwasi Prince Ayebaemi, a dedicated Full-Stack Developer and the Co-founder and COO of BMP Inovations. With over 5 
+Summary
+cel.app/
+https://linkedin.com/in/ayebaemi-anwasi-b99854259 • https://github.com/Ayewealth • https://my-react-portfolio-green.ver-
+Ayebaemianwasi70@gmail.com    • +2348151134638
+Full-Stack Developer
+Ayebaemi Anwasi
+----------------Page (0) Break----------------
+digital transformation.
+The app is nearing its official launch on the app store, marking a significant milestone in the company's 
+met business objectives and delivered a successful product.
+• Collaboration: Worked closely with both backend developers and the client to ensure that the project 
+app for better user engagement and accessibility.
+• Company Growth:    Played a key role in driving a 30% increase in company growth by optimizing the 
+closely with the backend team to ensure seamless functionality.
+• Mobile Development:   Developed and enhanced the mobile application using React Native, working 
+understanding and overcoming the technical challenges of transitioning to an online platform.
+Welearn is a platform where parents can hire tutors to teach their children any subject. My work involved 
+As a Mobile Developer for Welearn, I contributed to bringing the company’s established business online. 
+Technologies: Django   • React • React Native  • Python   • JavaScript
+Remote
+Welearn • Contract
+Mar 2024  – Dec 2024  • 9 mos
+Mobile Developer
+My work on the rider app was essential in ensuring the overall success of the FoodGrab platform.
+services.
+• API Integration: Integrated RESTful APIs for seamless interaction between the frontend and backend 
+successful project delivery.
+• Collaboration: Partnered closely with project and product managers to meet milestones and ensure 
+React Native.
+• Full Stack Development: Developed features across both mobile and web platforms using React and 
+of FoodGrab’s delivery process, contributing to the project’s near completion.
+• Rider App Development:    Took the lead on building and optimizing the rider app, a key component 
+and website, with a primary focus on the rider app.
+app, to life. I collaborated with a large cross-functional team to develop the mobile app, web application, 
+As a Full Stack Developer, I played a crucial role in bringing FoodGrab, a flexible and fast food delivery 
+Technologies: React • React Native  • Node.js • Expo  • JavaScript
+Remote
+FoodGrab  • Contract
+Jan 2024  – Dec 2024  • 11 mos
+FullStack Developer
+global building community through technology.
+My contributions were instrumental in aligning with GetBilding's mission to empower and connect the 
+trends, driving ongoing innovation within the platform.
+• Code Quality: Engaged in regular code reviews and continuous learning to stay current with industry 
+• Web Accessibility: Prioritized inclusivity by implementing best practices for web accessibility.
+resulting in a highly efficient and user-friendly interface.
+• Platform Optimization:   Focused on performance, scalability, and adherence to industry standards, 
+ing a seamless user experience for construction professionals.
+• Frontend & Backend Development:     Developed and maintained features across the patform, ensur-
+Rest Framework.
+and backend development, leveraging a robust technology stack including React, Python, and Django 
+industry, I collaborated closely with a skilled team of two developers. My role spanned both frontend 
+As a key contributor to GetBilding, an innovative online platform serving the construction and building 
+Technologies: React • Django   • Python
+Remote
+GetBilding • Part-time
+Aug 2023  – Dec 2023  • 4 mos
+Frontend Developer
+----------------Page (1) Break----------------
+oper community.
+Promptopia showcases my ability to design and develop tools that address specific needs in the devel-
+• Technical Skills: Leveraged Nextjs to build and deploy the platform.
+developers' workflows.
+• Functionality: Streamlined the process of finding and using API prompts, enhancing the efficiency of 
+• Platform Development:   Created a user-friendly interface for accessing a wide range of API prompts.
+on simplifying the process of discovering and utilizing API prompts for developers.
+Developed Promptopia, a platform designed to provide easy access to API prompts. This project focuses 
+Technologies: Next.js • Tailwind css • TypeScript
+1 coworker
+Oct 2023  – Oct 2023 • 
+Promptopia
+Projects
+high-quality, future-ready applications.
+signing scalable APIs, crafting user-friendly interfaces, and integrating advanced technologies to deliver 
+and Web 3, to create forward-thinking solutions that address complex challenges. My role involves de-
+Native, Next.js, and Tailwind CSS. Our team also explores cutting-edge technologies, including AI/ML 
+applications, and mobile solutions using technologies like Python, Django, DRF, JavaScript, React, React 
+As a Fullstack Developer at Tech Adventures, I contribute to the development of innovative tools, web 
+Technologies: Python   • JavaScript • React • React Native  • Next.js
+Remote
+Tech Adventures • Full-time
+Jan 2025  – Dec 2025  • 11 mos
+Fullstack Developer
+needs.
+This role allows me to rapidly deliver functional and innovative applications tailored to meet diverse user 
+solutions while ensuring high performance and seamless integration with the platform's capabilities. 
+robust web applications and APIs. My work involves designing, developing, and deploying scalable 
+As a Fullstack Developer at Inhouz Cloud Services, I leverage the no-code/low-code platform to build 
+Technologies: MongoDB    • JavaScript • HTML/CSS
+Remote
+Inhouz Cloud Services • Full-time
+Jan 2025  – Mar 2026  • 1 yr 2 mos
+Fullstack Developer
+• Impact: My work directly contributed to the company's growth in size and profitability.
+cantly to the company's expansion.
+• Web Applications: Developed various web applications as a one-person team, contributing signifi-
+user engagement and increasing traffic.
+• Website Development:     Spearheaded the creation and growth of the company's website, enhancing 
+website, which resulted in a 5% increase in profit margin due to the growth in web traffic.
+As the Lead Frontend Developer, I was responsible for designing, developing, and scaling the company’s 
+Technologies: HTML/CSS    • JavaScript • Git • GitHub
+Port Harcourt, Nigeria
+PaddeeCyberSystem  • Full-time
+Jan 2024  – Feb 2024  • 1 mo
+Frontend Developer
+----------------Page (2) Break----------------
+English (Full professional proficiency)
+Languages
+• • NIIT Institute Higher National Diploma - HND, Computer Software Engineering Dec 2021 - Jan 2024
+Port Harcourt, Nigeria
+National Institute Of Information Technology
+Jan 2022  – Dec 2024  • 2 yrs 11 mos
+HND : Computer Software Engineering
+Education
+tools.
+with Tailwind CSS for styling. This project showcases my skills in building interactive, collaborative design 
+I created a Figma clone using Next.js, Canvas, Fabric.js, and Liveblocks for real-time collaboration, along 
+Technologies: JavaScript • Next.js • HTML Canvas API   • Fabric.js
+1 coworker
+Sep 2024  – Sep 2024  • 
+Figma Clone
+development tools to create innovative solutions.
+This project demonstrates my proficiency in leveraging advanced AI technologies and modern web 
+documents.
+• User Interaction: Designed a user-friendly chat interface to facilitate easy communication with PDF 
+improve performance.
+• Continuous Improvement:     Regularly updated and refined the tool to expand its capabilities and 
+responsive styling.
+• Frontend Development:    Employed Next.js for building the frontend and Tailwind CSS for modern, 
+LangChain for chaining together AI-driven operations, enabling intuitive interactions with PDF content.
+• AI Integration: Utilized OpenAI for natural language processing, Pinecone for vector search, and 
+functionality and user experience.
+a chat interface. This ongoing project involves continuous updates and improvements to enhance 
+Developed an AI-driven tool that allows users to interact with and query their PDF documents through 
+Technologies: Next.js • Tailwind css • TypeScript  • Langchain  • Pinecone
+1 coworker
+Jan 2023  – present
+Quill
+casing my expertise in web development and commitment to excellence.
+This project has enabled me to provide valuable learning opportunities to a worldwide audience, show-
+trends to drive ongoing innovation.
+• Code Quality: Maintained high code quality through regular reviews and stayed updated with industry 
+• User Experience:  Designed a user-friendly interface while adhering to web accessibility standards.
+ensuring a smooth user experience.
+• Performance & Scalability: Focused on optimizing the platform for high performance and scalability, 
+Framework for the backend to create a robust platform.
+• Full Stack Development: Utilized React for the frontend and Python with Django and Django Rest 
+frontend and backend development to deliver a seamless and engaging learning experience globally.
+hensive system for users to buy courses, join or host classes, and find mentors. The project involved both 
+As the creator and developer of this innovative online course platform, I designed and built a compre-
+Technologies: Python   • JavaScript • Django   • React • SCSS
+1 coworker
+Jan 2023  – present
+OpenMinds
+----------------Page (3) Break----------------

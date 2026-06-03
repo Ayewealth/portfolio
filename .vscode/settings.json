@@ -1,0 +1,8 @@
+{
+  "editor.formatOnSave": true,
+  "files.autoSave": "afterDelay",
+  "editor.defaultFormatter": "esbenp.prettier-vscode",
+  "editor.fontFamily": "Consolas, 'Courier New', monospace,poppins",
+  "eslint.format.enable": true,
+  "editor.formatOnPaste": true
+}
